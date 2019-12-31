@@ -1,6 +1,5 @@
-# SFMC Page Base Structure
 
-* Site Necessary Code
+* Nav/Header
 ```
 <nav>
   %%[
