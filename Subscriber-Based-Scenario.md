@@ -1,4 +1,5 @@
-* SUBSCRIBER BASED SCENARIO
+# SUBSCRIBER BASED SCENARIO
+
   - HTML Preference
     ```
      var results = Subscriber.Retrieve({Property:"EmailAddress",SimpleOperator:"equals",Value:email});
