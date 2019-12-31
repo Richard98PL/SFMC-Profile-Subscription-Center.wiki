@@ -1,4 +1,3 @@
-# SUBSCRIBER BASED SCENARIO
 
   - HTML Preference
     ```
