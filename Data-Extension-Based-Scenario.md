@@ -1,4 +1,4 @@
-* DATA EXTENSION SCENARIO
+
  
   - Data Extension Columns Retrieve
     ```
