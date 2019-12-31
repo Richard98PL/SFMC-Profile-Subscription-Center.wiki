@@ -1,4 +1,4 @@
-# SFMC Custom Centres Necessary Structures
+# SFMC Page Base Structure
 
 * Site Necessary Code
 ```
