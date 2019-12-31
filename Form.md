@@ -1,4 +1,4 @@
-- Form Tag
+  - Form Tag
     ```
     <form method="POST" action="%%=Concat(RedirectTo(@ProfileCenterPageURL),'?email=',RequestParameter('email'))=%%">
     ```
